@@ -1,0 +1,5 @@
+mentee,model,quant_method,bits,task,n_problems,n_samples,selector,accuracy,weights_gb,peak_mem_gb,wall_clock_s,tokens_generated,gpu,notes
+hardik-mirg,Qwen2.5-Coder-3B,none,16,mbpp,200,1,greedy,0.65,6.172,6.713,245.3,37057,T4,quant=fp16 backend=hf T=0.0 bpw=16.00
+hardik-mirg,Qwen2.5-Coder-3B,bnb,8,mbpp,200,1,greedy,0.665,3.397,3.88,944.3,36263,T4,quant=bnb-8bit backend=hf T=0.0 bpw=8.81
+hardik-mirg,Qwen2.5-Coder-3B,bnb,4,mbpp,200,1,greedy,0.58,2.01,2.638,410.9,42537,T4,quant=bnb-4bit backend=hf T=0.0 bpw=9.47
+hardik-mirg,Qwen2.5-Coder-3B,rtn,4,mbpp,200,1,greedy,0.0,2.053,6.74,374.4,97151,T4,quant=rtn-4 backend=hf T=0.0 bpw=5.32

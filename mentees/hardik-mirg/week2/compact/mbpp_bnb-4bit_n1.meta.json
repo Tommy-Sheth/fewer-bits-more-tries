@@ -1,0 +1,23 @@
+{
+ "model": "Qwen2.5-Coder-3B",
+ "quant": "bnb-4bit",
+ "quant_method": "bnb",
+ "bits": 4,
+ "bits_per_weight": 9.47,
+ "backend": "hf",
+ "task": "mbpp",
+ "n_problems": 200,
+ "n_samples": 1,
+ "temperature": 0.0,
+ "top_p": 0.95,
+ "max_new_tokens": 512,
+ "seed": 0,
+ "weights_gb": 2.01,
+ "peak_mem_gb": 2.638,
+ "wall_clock_s": 410.9,
+ "load_s": 10.2,
+ "tokens_generated": 42537,
+ "gpu": "T4",
+ "avg_prompt_tokens": 87.6,
+ "avg_answer_tokens": 212.7
+}
