@@ -1,0 +1,4 @@
+version,weights_gb,peak_gb,load_s,tokens_per_s,correct_of_5,gpu
+16-bit,3.09,3.11,63.9,13.2,2,Tesla T4
+8-bit (bitsandbytes),1.78,1.84,21.7,6.3,2,Tesla T4
+4-bit NF4 (bitsandbytes),1.12,1.26,4.0,19.2,4,Tesla T4
