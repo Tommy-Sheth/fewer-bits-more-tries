@@ -12,9 +12,9 @@
 |---|---|---|
 | 1 | Complete | [Week 1 experiments](week1/) · [project pitch](week1/pitch.md) |
 | 2 | Complete | [Week 2 experiment](week2/) · [results](results.csv) |
-| 3 | Not started | Quality Cliff |
+| 3 | Complete | [Week 3 experiment](week3/) · [memo](week3/memo.md) · [prediction](week3/prediction.md) |
 | 4 | Not started | More Tries |
 | 5 | Not started | Break-Even Point |
 | 6 | Not started | Report and demo |
 
-Week 2 compares FP16, BNB 8-bit, BNB NF4 4-bit and GGUF Q4_K_M on the same frozen 200 Hindi questions. The results and their limitations are discussed in the Week 2 notebook.
+Week 2 compares FP16, BNB 8-bit, BNB NF4 4-bit and GGUF Q4_K_M on the same frozen 200 Hindi questions. Week 3 completes the sweep with `gguf-q8_0`, `gguf-q6_k`, `gguf-q5_k_m`, `gguf-q3_k_m`, `gguf-q2_k`, `rtn-4` and `rtn-3`, labels 30 failures, plots the quality cliff, and records numerical Stage 2 predictions in `week3/prediction.md`.
