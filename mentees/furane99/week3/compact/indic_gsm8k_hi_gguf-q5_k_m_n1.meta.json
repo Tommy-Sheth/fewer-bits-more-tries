@@ -1,0 +1,23 @@
+{
+ "model": "Qwen2.5-1.5B-Instruct",
+ "quant": "gguf-q5_k_m",
+ "quant_method": "gguf",
+ "bits": 5,
+ "bits_per_weight": 5.79,
+ "backend": "hf",
+ "task": "indic_gsm8k_hi",
+ "n_problems": 200,
+ "n_samples": 1,
+ "temperature": 0.0,
+ "top_p": 0.95,
+ "max_new_tokens": 512,
+ "seed": 0,
+ "weights_gb": 1.285,
+ "peak_mem_gb": 4.626,
+ "wall_clock_s": 299.7,
+ "load_s": 326.5,
+ "tokens_generated": 33575,
+ "gpu": "GeForce",
+ "avg_prompt_tokens": 350.1,
+ "avg_answer_tokens": 167.9
+}

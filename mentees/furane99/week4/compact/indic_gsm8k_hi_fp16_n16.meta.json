@@ -1,0 +1,23 @@
+{
+ "model": "Qwen2.5-1.5B-Instruct",
+ "quant": "fp16",
+ "quant_method": "none",
+ "bits": 16,
+ "bits_per_weight": null,
+ "backend": "vllm",
+ "task": "indic_gsm8k_hi",
+ "n_problems": 200,
+ "n_samples": 16,
+ "temperature": 0.7,
+ "top_p": 0.95,
+ "max_new_tokens": 512,
+ "seed": 0,
+ "weights_gb": 3.087,
+ "peak_mem_gb": null,
+ "wall_clock_s": 254.1,
+ "load_s": 71.6,
+ "tokens_generated": 562723,
+ "gpu": "GeForce",
+ "avg_prompt_tokens": 350.1,
+ "avg_answer_tokens": 175.9
+}
