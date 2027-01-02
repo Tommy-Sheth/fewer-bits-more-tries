@@ -10,3 +10,12 @@ furane99,Qwen2.5-1.5B-Instruct,gguf,3,indic_gsm8k_hi,200,1,greedy,0.08,0.924,4.6
 furane99,Qwen2.5-1.5B-Instruct,gguf,2,indic_gsm8k_hi,200,1,greedy,0.015,0.753,4.626,426.5,99492,GeForce,quant=gguf-q2_k backend=hf T=0.0 bpw=3.39
 furane99,Qwen2.5-1.5B-Instruct,rtn,4,indic_gsm8k_hi,200,1,greedy,0.025,1.143,4.158,339.1,12012,GeForce,quant=rtn-4 backend=hf T=0.0 bpw=5.92
 furane99,Qwen2.5-1.5B-Instruct,rtn,3,indic_gsm8k_hi,200,1,greedy,0.0,0.979,4.158,364.9,101563,GeForce,quant=rtn-3 backend=hf T=0.0 bpw=5.07
+furane99,Qwen2.5-1.5B-Instruct,gguf,2,indic_gsm8k_hi,200,16,first,0.0084,0.753,,3929.5,1582757,GeForce,quant=gguf-q2_k backend=vllm T=0.7
+furane99,Qwen2.5-1.5B-Instruct,gguf,2,indic_gsm8k_hi,200,16,majority,0.02,0.753,,3929.5,1582757,GeForce,quant=gguf-q2_k backend=vllm T=0.7
+furane99,Qwen2.5-1.5B-Instruct,gguf,2,indic_gsm8k_hi,200,16,oracle,0.085,0.753,,3929.5,1582757,GeForce,quant=gguf-q2_k backend=vllm T=0.7
+furane99,Qwen2.5-1.5B-Instruct,gguf,3,indic_gsm8k_hi,200,16,first,0.0516,0.924,,1645.2,647092,GeForce,quant=gguf-q3_k_m backend=vllm T=0.7
+furane99,Qwen2.5-1.5B-Instruct,gguf,3,indic_gsm8k_hi,200,16,majority,0.075,0.924,,1645.2,647092,GeForce,quant=gguf-q3_k_m backend=vllm T=0.7
+furane99,Qwen2.5-1.5B-Instruct,gguf,3,indic_gsm8k_hi,200,16,oracle,0.355,0.924,,1645.2,647092,GeForce,quant=gguf-q3_k_m backend=vllm T=0.7
+furane99,Qwen2.5-1.5B-Instruct,none,16,indic_gsm8k_hi,200,16,first,0.0969,3.087,,254.1,562723,GeForce,quant=fp16 backend=vllm T=0.7
+furane99,Qwen2.5-1.5B-Instruct,none,16,indic_gsm8k_hi,200,16,majority,0.14,3.087,,254.1,562723,GeForce,quant=fp16 backend=vllm T=0.7
+furane99,Qwen2.5-1.5B-Instruct,none,16,indic_gsm8k_hi,200,16,oracle,0.475,3.087,,254.1,562723,GeForce,quant=fp16 backend=vllm T=0.7
